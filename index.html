@@ -21,12 +21,12 @@ h1{font-size:clamp(42px,7vw,76px);line-height:1.05;color:#fff;margin-bottom:18px
 h1 span{color:#60a5fa}
 .hero p{max-width:650px;color:#94a3b8;font-size:18px}
 .buttons{margin-top:28px;display:flex;gap:14px;flex-wrap:wrap}
-.btn{padding:12px 19px;border-radius:9px;background:#2563eb;color:white;font-weight:700}
+.btn{padding:12px 19px;border-radius:9px;background:#2563eb;color:white;font-weight:700;transition:transform .2s}
 .btn.alt{background:transparent;border:1px solid #334155}
 .btn:hover{transform:translateY(-2px)}
 .card{background:#111827;border:1px solid #263244;border-radius:18px;padding:28px;box-shadow:0 18px 60px rgba(0,0,0,.25)}
 .profile-card{text-align:center}
-.avatar{width:145px;height:145px;border-radius:50%;margin:0 auto 18px;display:block;object-fit:cover;object-position:center top;border:3px solid #60a5fa}
+.avatar{width:160px;height:160px;border-radius:50%;margin:0 auto 18px;display:block;object-fit:cover;object-position:center top;border:3px solid #60a5fa}
 .profile-card h2{color:#fff;margin-bottom:6px}.profile-card p{color:#94a3b8;font-size:14px}
 section{max-width:1100px;margin:auto;padding:90px 22px}
 .section-title{font-size:34px;color:#fff;margin-bottom:10px}.section-sub{color:#94a3b8;margin-bottom:32px}
@@ -36,52 +36,140 @@ section{max-width:1100px;margin:auto;padding:90px 22px}
 .timeline{border-left:2px solid #1d4ed8;padding-left:24px}
 .item{margin-bottom:28px;position:relative}.item:before{content:"";position:absolute;left:-32px;top:7px;width:12px;height:12px;border-radius:50%;background:#60a5fa}
 .item h3{color:#fff}.meta{color:#60a5fa;font-size:14px;margin:3px 0 9px}.item p{color:#94a3b8}
+.project-list{display:flex;flex-direction:column;gap:20px}
 .project{display:grid;grid-template-columns:1fr 2fr;gap:24px;align-items:start}
 .project h3{font-size:24px;color:#fff}.project p{color:#94a3b8}
-.contact{display:grid;grid-template-columns:1fr 1fr;gap:20px}.contact a{color:#93c5fd}
+.contact{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}.contact a{color:#93c5fd}
 footer{text-align:center;padding:30px 20px;border-top:1px solid #1f2937;color:#64748b}
 @media(max-width:750px){.links{display:none}.hero-inner,.grid,.project,.contact{grid-template-columns:1fr}.hero{padding-top:100px}section{padding:65px 20px}}
 </style>
 </head>
 <body>
-<nav><div class="nav"><a class="logo" href="#home">Aditya Pache<span>.</span></a>
-<div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></div></nav>
+<nav>
+  <div class="nav">
+    <a class="logo" href="#home">Aditya Pache<span>.</span></a>
+    <div class="links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
 
-<header class="hero" id="home"><div class="hero-inner">
-<div><div class="badge">Java Full Stack Developer · Pune, Maharashtra</div>
-<h1>Hi, I'm <span>Aditya Pache</span>.</h1>
-<p>Motivated and detail-oriented Java Full Stack Developer with hands-on experience building web applications using Java, Spring Boot, Hibernate, MySQL, HTML, CSS, JavaScript and React.</p>
-<div class="buttons"><a class="btn" href="#projects">View My Work</a><a class="btn alt" href="mailto:adityapache1303@gmail.com">Contact Me</a></div></div>
-<div class="card profile-card"><img class="avatar" src="Aditya Image.jpeg" alt="Aditya Pache - Java Full Stack Developer"><h2>Java Full Stack Developer</h2><p>Open to internship and web development opportunities.</p><br><p>📍 Pune, Maharashtra<br>📧 adityapache1303@gmail.com<br>📱 8830452007</p></div>
-</div></header>
+<header class="hero" id="home">
+  <div class="hero-inner">
+    <div>
+      <div class="badge">Java Full Stack Developer · Pune, Maharashtra</div>
+      <h1>Hi, I'm <span>Aditya Pache</span>.</h1>
+      <p>Motivated and detail-oriented Java Full Stack Developer with hands-on experience building web applications using Java, Spring Boot, Hibernate, MySQL, HTML, CSS, JavaScript and React.</p>
+      <div class="buttons">
+        <a class="btn" href="#projects">View My Work</a>
+        <a class="btn alt" href="mailto:adityapache1303@gmail.com">Contact Me</a>
+      </div>
+    </div>
+    <div class="card profile-card">
+      <img class="avatar" src="aditya.jpg" alt="Aditya Pache - Java Full Stack Developer">
+      <h2>Java Full Stack Developer</h2>
+      <p>Open to internship and web development opportunities.</p><br>
+      <p>📍 Pune, Maharashtra<br>📧 adityapache1303@gmail.com<br>📱 +91 8830452007</p>
+    </div>
+  </div>
+</header>
 
-<section id="about"><h2 class="section-title">About Me</h2><p class="section-sub">A developer who enjoys learning, building and sharing practical technology.</p>
-<div class="card"><p>I have a strong understanding of object-oriented programming, database management and software development principles. I enjoy developing responsive, scalable applications and working across frontend, backend and database layers. I also bring practical teaching experience through Java Full Stack training.</p></div></section>
+<section id="about">
+  <h2 class="section-title">About Me</h2>
+  <p class="section-sub">A developer who enjoys learning, building and sharing practical technology.</p>
+  <div class="card">
+    <p>I have a strong understanding of object-oriented programming, database management and software development principles. I enjoy developing responsive, scalable applications and working across frontend, backend and database layers. I also bring practical teaching experience through Java Full Stack training.</p>
+  </div>
+</section>
 
-<section id="skills"><h2 class="section-title">Technical Skills</h2><p class="section-sub">Technologies and concepts from my resume.</p>
-<div class="grid">
-<div class="card skill-group"><h3>Programming</h3><div class="tags"><span class="tag">Java</span><span class="tag">JavaScript</span><span class="tag">SQL</span></div></div>
-<div class="card skill-group"><h3>Frontend</h3><div class="tags"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span><span class="tag">React.js</span></div></div>
-<div class="card skill-group"><h3>Backend</h3><div class="tags"><span class="tag">Core Java</span><span class="tag">OOP</span><span class="tag">Advanced Java</span><span class="tag">JDBC</span><span class="tag">Servlet</span><span class="tag">JSP</span><span class="tag">Spring Boot</span><span class="tag">Hibernate</span></div></div>
-<div class="card skill-group"><h3>Database & Tools</h3><div class="tags"><span class="tag">MySQL</span><span class="tag">Git & GitHub</span><span class="tag">Eclipse IDE</span><span class="tag">VS Code</span><span class="tag">REST APIs</span><span class="tag">MVC</span><span class="tag">DSA</span><span class="tag">DBMS</span></div></div>
-</div></section>
+<section id="skills">
+  <h2 class="section-title">Technical Skills</h2>
+  <p class="section-sub">Technologies and concepts from my resume.</p>
+  <div class="grid">
+    <div class="card skill-group">
+      <h3>Programming</h3>
+      <div class="tags"><span class="tag">Java</span><span class="tag">JavaScript</span><span class="tag">SQL</span></div>
+    </div>
+    <div class="card skill-group">
+      <h3>Frontend</h3>
+      <div class="tags"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span><span class="tag">React.js</span></div>
+    </div>
+    <div class="card skill-group">
+      <h3>Backend</h3>
+      <div class="tags"><span class="tag">Core Java</span><span class="tag">OOP</span><span class="tag">Advanced Java</span><span class="tag">JDBC</span><span class="tag">Servlet</span><span class="tag">JSP</span><span class="tag">Spring Boot</span><span class="tag">Hibernate</span></div>
+    </div>
+    <div class="card skill-group">
+      <h3>Database & Tools</h3>
+      <div class="tags"><span class="tag">MySQL</span><span class="tag">Git & GitHub</span><span class="tag">Eclipse IDE</span><span class="tag">VS Code</span><span class="tag">REST APIs</span><span class="tag">MVC</span><span class="tag">DSA</span><span class="tag">DBMS</span></div>
+    </div>
+  </div>
+</section>
 
-<section id="experience"><h2 class="section-title">Experience</h2><p class="section-sub">Professional and hands-on development experience.</p>
-<div class="card timeline">
-<div class="item"><h3>Java Full Stack Trainer — Shorat Innovations Pvt. Ltd.</h3><div class="meta">November 2025 – Present</div><p>Deliver practical training in Core Java, Advanced Java, SQL, HTML, CSS, JavaScript, React.js, Spring and Spring Boot. Conduct hands-on coding sessions covering OOP, JDBC, REST APIs, database connectivity and web development. Guide students through real-world Java Full Stack projects and industry-oriented coding practices.</p></div>
-<div class="item"><h3>Web Development Intern — Code Alpha</h3><div class="meta">August 2025 – September 2025</div><p>Developed web applications using Java, Spring Boot, HTML, CSS, JavaScript and MySQL. Implemented CRUD operations, integrated frontend components with backend services, worked with JDBC and RESTful APIs, and performed debugging, testing and optimization.</p></div>
-</div></section>
+<section id="experience">
+  <h2 class="section-title">Experience</h2>
+  <p class="section-sub">Professional and hands-on development experience.</p>
+  <div class="card timeline">
+    <div class="item">
+      <h3>Java Full Stack Trainer — Shorat Innovations Pvt. Ltd.</h3>
+      <div class="meta">November 2025 – Present</div>
+      <p>Deliver practical training in Core Java, Advanced Java, SQL, HTML, CSS, JavaScript, React.js, Spring and Spring Boot. Conduct hands-on coding sessions covering OOP, JDBC, REST APIs, database connectivity and web development. Guide students through real-world Java Full Stack projects and industry-oriented coding practices.</p>
+    </div>
+    <div class="item">
+      <h3>Web Development Intern — Code Alpha</h3>
+      <div class="meta">August 2025 – September 2025</div>
+      <p>Developed web applications using Java, Spring Boot, HTML, CSS, JavaScript and MySQL. Implemented CRUD operations, integrated frontend components with backend services, worked with JDBC and RESTful APIs, and performed debugging, testing and optimization.</p>
+    </div>
+  </div>
+</section>
 
-<section id="projects"><h2 class="section-title">Projects</h2><p class="section-sub">Selected project listed in my resume.</p>
-<div class="card project"><div><h3>Hygenic Agro</h3><div class="meta">Java · Spring Boot · MySQL · HTML · CSS · JavaScript</div></div>
-<div><p>Developed a web application using Java, Spring Boot, HTML, CSS, JavaScript and MySQL. Implemented CRUD operations and integrated frontend components with backend services, with work involving Core Java, OOP, JDBC and RESTful APIs.</p></div></div></section>
+<section id="projects">
+  <h2 class="section-title">Projects</h2>
+  <p class="section-sub">Selected software projects built with Java Full Stack technologies.</p>
+  <div class="project-list">
+    <div class="card project">
+      <div>
+        <h3>EV Charging Time & Car Identification</h3>
+        <div class="meta">Java · Spring Boot · React.js</div>
+      </div>
+      <div>
+        <p>Full-stack final project focused on identifying car models and calculating electric vehicle charging times based on battery and charger specifications, pairing a Spring Boot REST API backend with a responsive React frontend.</p>
+      </div>
+    </div>
+    <div class="card project">
+      <div>
+        <h3>Hygenic Agro</h3>
+        <div class="meta">Java · Spring Boot · MySQL · HTML · CSS · JavaScript</div>
+      </div>
+      <div>
+        <p>Developed a web application using Java, Spring Boot, HTML, CSS, JavaScript and MySQL. Implemented CRUD operations and integrated frontend components with backend services, with work involving Core Java, OOP, JDBC and RESTful APIs.</p>
+      </div>
+    </div>
+  </div>
+</section>
 
-<section id="education"><h2 class="section-title">Education</h2><div class="card"><h3>Bachelor of Engineering (B.E.) — Computer Engineering</h3><div class="meta">Savitribai Phule Pune University (SPPU) · 2023 – 2027</div></div></section>
+<section id="education">
+  <h2 class="section-title">Education</h2>
+  <div class="card">
+    <h3>Bachelor of Engineering (B.E.) — Computer Engineering</h3>
+    <div class="meta">Savitribai Phule Pune University (SPPU) · 2023 – 2027</div>
+  </div>
+</section>
 
-<section id="contact"><h2 class="section-title">Let's Connect</h2><p class="section-sub">I'm interested in internship and web development opportunities.</p>
-<div class="contact"><div class="card"><h3>Email</h3><p><a href="mailto:adityapache1303@gmail.com">adityapache1303@gmail.com</a></p></div>
-<div class="card"><h3>Phone</h3><p><a href="tel:+918830452007">+91 8830452007</a></p></div>
-</div></section>
+<section id="contact">
+  <h2 class="section-title">Let's Connect</h2>
+  <p class="section-sub">I'm interested in internship and web development opportunities.</p>
+  <div class="contact">
+    <div class="card"><h3>Email</h3><p><a href="mailto:adityapache1303@gmail.com">adityapache1303@gmail.com</a></p></div>
+    <div class="card"><h3>Phone</h3><p><a href="tel:+918830452007">+91 8830452007</a></p></div>
+    <div class="card"><h3>GitHub</h3><p><a href="https://github.com/adipache1357" target="_blank">github.com/adipache1357</a></p></div>
+    <div class="card"><h3>LinkedIn</h3><p><a href="https://linkedin.com" target="_blank">Add your LinkedIn URL here</a></p></div>
+  </div>
+</section>
 
 <footer>© 2026 Aditya Pache · Java Full Stack Developer</footer>
-</body></html>
+</body>
+</html>
